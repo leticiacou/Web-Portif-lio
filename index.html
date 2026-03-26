@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifólio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="src/css/estilo.css">
+</head>
+
+<body>
+    <header class="header_portifolio" id="header_portifolio">
+        <nav class="nav_portifolio">
+            <ul>
+                <li><a href="#header_portifolio">Ínicio</a></li>
+                <li><a href="#sobre_mim">Sobre</a></a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#contatos">Contatos</a></li>
+            </ul>
+        </nav>
+        <main class="main_portifolio">
+            <div class="imagem_portifolio">
+                <img src="src/assets/fotoDePerfil.png" alt="">
+            </div>
+            <div class="info_portifolio">
+                <h1>Olá, sou a Letícia</h1>
+                <p>Desenvolvedora Backend focada em APIs e sistemas de alta disponibilidade.</p>
+            </div>
+            <div class="botoes_portifolio">
+                <a href="#projetos"><button>Ver Projetos</button></a>
+                <a href="#contatos"><button>Entre em Contato</button></a>
+            </div>
+        </main>
+    </header>
+
+    <main>
+        <div class="sobre_mim" id="sobre_mim">
+            <div class="texto_sobre_mim">
+                <h1>Sobre mim</h1>
+                <p>Desenvolvedora de Software Especialista em Backend & Arquitetura de APIs
+                    Com foco sólido na construção de ecossistemas robustos, atuo na linha de frente da engenharia de
+                    software para transformar regras de negócio complexas em sistemas escaláveis, resilientes e de alta
+                    performance.</p>
+            </div>
+            <div class="area_cards_sobre_mim">
+                <div class="cards_sobre_mim">
+                    <img src="src/assets/fotoCodigo.png" alt="">
+                    <h3>Desenvolvimento</h3>
+                    <p>Criação de aplicações web modernas e responsivas com as melhores tecnologias.</p>
+                </div>
+                <div class="cards_sobre_mim">
+                    <img src="src/assets/fotoDeArte.png" alt="">
+                    <h3>Designs</h3>
+                    <p>Interfaces intuitivas e atraentes que proporcionam excelente experiência ao usuário.</p>
+                </div>
+                <div class="cards_sobre_mim">
+                    <img src="src/assets/fotoFoguete.png" alt="">
+                    <h3>Performance</h3>
+                    <p>Otimização e velocidade para garantir a melhor performance em todos os dispositivos.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="projetos" id="projetos">
+            <div class="texto_projetos">
+                <h1>Projetos</h1>
+                <p>Confira alguns dos meus projetos mais recentes</p>
+            </div>
+            <div class="area_cards_projetos">
+
+                <div class="cards_projetos">
+                    <div class="img_cards_projetos">
+                        <p>🍕</p>
+                    </div>
+                    <div class="texto_cards_projetos">
+                        <h3>Pizzaria</h3>
+                        <p>Infraestrutura escalável com modelagem de dados complexa para customização de produtos. API
+                            robusta com foco em segurança (Auth).</p>
+                    </div>
+                    <div class="tecnologias_cards_projetos">
+                        <p>Typescript</p>
+                        <p>React</p>
+                        <p>Express</p>
+                    </div>
+                    <div class="codigo_cards_projetos">
+                        <img src="src/assets/logoGithub1.png" alt="">
+                        <a href="https://github.com/leticiacou/Pizzaria">Código Github</a>
+                    </div>
+                </div>
+
+                <div class="cards_projetos">
+                    <div class="img_cards_projetos">
+                        <p>📍</p>
+                    </div>
+                    <div class="texto_cards_projetos">
+                        <h3>API de Rota</h3>
+                        <p>Microserviço de rotas entre coordenadas geográficas. A API consome provedores externos,
+                            retornando rotas otimizadas em Json.</p>
+                    </div>
+                    <div class="tecnologias_cards_projetos">
+                        <p>Typescript</p>
+                        <p>Express</p>
+                        <p>Supabase</p>
+                    </div>
+                    <div class="codigo_cards_projetos">
+                        <img src="src/assets/logoGithub1.png" alt="">
+                        <a href="https://github.com/leticiacou/Calculo-de-Rota">Código Github</a>
+                    </div>
+                </div>
+
+                <div class="cards_projetos">
+                    <div class="img_cards_projetos">
+                        <p>💵</p>
+                    </div>
+                    <div class="texto_cards_projetos">
+                        <h3>Sistema de Banco</h3>
+                        <p>Implementação de um núcleo bancário focado na aplicação da Orientação a Objetos. O sistema
+                            gerencia operações de saque, depósito e transferências.</p>
+                    </div>
+                    <div class="tecnologias_cards_projetos">
+                        <p>Java</p>
+                        <p>O/I</p>
+                        <p>POO</p>
+                    </div>
+                    <div class="codigo_cards_projetos">
+                        <img src="src/assets/logoGithub1.png" alt="">
+                        <a href="https://github.com/leticiacou/Banco-Java">Código Github</a>
+                    </div>
+                </div>
+
+                <div class="cards_projetos">
+                    <div class="img_cards_projetos">
+                        <p>🔑</p>
+                    </div>
+                    <div class="texto_cards_projetos">
+                        <h3>Validador de Senha</h3>
+                        <p>Implementação de um sistema de segurança baseado em lógica pura. O sistema utiliza estruturas
+                            de controle para validar a complexidade de strings.</p>
+                    </div>
+                    <div class="tecnologias_cards_projetos">
+                        <p>Python</p>
+                        <p>O/I</p>
+                    </div>
+                    <div class="codigo_cards_projetos">
+                        <img src="src/assets/logoGithub1.png" alt="">
+                        <a href="https://github.com/leticiacou/Password-Validator">Código Github</a>
+                    </div>
+                </div>
+
+                <div class="cards_projetos">
+                    <div class="img_cards_projetos">
+                        <p>📖</p>
+                    </div>
+                    <div class="texto_cards_projetos">
+                        <h3>Biblioteca</h3>
+                        <p>O sistema gerencia o ciclo de uma biblioteca simples, permitindo a reserva de obras, consulta
+                            de histórico e cadastro de usuários</p>
+                    </div>
+                    <div class="tecnologias_cards_projetos">
+                        <p>Java</p>
+                        <p>O/I</p>
+                        <p>POO</p>
+                    </div>
+                    <div class="codigo_cards_projetos">
+                        <img src="src/assets/logoGithub1.png" alt="">
+                        <a href="https://github.com/leticiacou/Biblioteca-Java">Código Github</a>
+                    </div>
+                </div>
+
+                <div class="cards_projetos">
+                    <div class="img_cards_projetos">
+                        <p>📝</p>
+                    </div>
+                    <div class="texto_cards_projetos">
+                        <h3>TO-DO List</h3>
+                        <p>Sistema de um gerenciador de tarefas focado na manipulação dados. O sistema permite o ciclo
+                            de vida de registros (Criação, Edição e Exclusão).</p>
+                    </div>
+                    <div class="tecnologias_cards_projetos">
+                        <p>Javascript</p>
+                        <p>HTML</p>
+                        <p>CSS</p>
+                    </div>
+                    <div class="codigo_cards_projetos">
+                        <img src="src/assets/logoGithub1.png" alt="">
+                        <a href="https://github.com/leticiacou/to_do_list">Código Github</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="habilidades" id="habilidades">
+            <div class="texto_habilidades">
+                <h1>Habilidades</h1>
+                <p>Tecnologias e ferramentas e tecnologias que utilizo no dia a dia</p>
+            </div>
+            <div class="area_cards_habilidades">
+                <div class="cards_habilidades">
+                    <h3>Backend</h3>
+                    <div class="AREA_card_habilidade">
+                        <div class="card_habilidade">Java</div>
+                        <div class="card_habilidade">Python</div>
+                        <div class="card_habilidade">TypeScript</div>
+                        <div class="card_habilidade">Javascript</div>
+                        <div class="card_habilidade">Node</div>
+                        <div class="card_habilidade">Express</div>
+                        <div class="card_habilidade">Prisma</div>
+                        <div class="card_habilidade">MVC</div>
+                        <div class="card_habilidade">SQL</div>
+                        <div class="card_habilidade">REST API</div>
+                    </div>
+                </div>
+                <div class="cards_habilidades">
+                    <h3>Frontend</h3>
+                    <div class="AREA_card_habilidade">
+                        <div class="card_habilidade">TypeScript</div>
+                        <div class="card_habilidade">React</div>
+                        <div class="card_habilidade">Nest.js</div>
+                        <div class="card_habilidade">Javascript</div>
+                        <div class="card_habilidade">HTML</div>
+                        <div class="card_habilidade">CSS</div>
+                        <div class="card_habilidade">Axios</div>
+                    </div>
+
+                </div>
+                <div class="cards_habilidades">
+                    <h3>Ferramentas</h3>
+                    <div class="AREA_card_habilidade">
+                        <div class="card_habilidade">Postman</div>
+                        <div class="card_habilidade">N8N</div>
+                        <div class="card_habilidade">Figma</div>
+                        <div class="card_habilidade">Supabase</div>
+                        <div class="card_habilidade">Expo Go</div>
+                        <div class="card_habilidade">Git</div>
+                        <div class="card_habilidade">Github</div>
+                        <div class="card_habilidade">Vscode</div>
+                        <div class="card_habilidade">Spider</div>
+                        <div class="card_habilidade">IntelliJ</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="contatos" id="contatos">
+            <div class="texto_contatos">
+                <h1>Contato</h1>
+                <p>Tem um projeto em mente? Vamos conversar!</p>
+            </div>
+            <div class="main_contatos">
+                <h3>Conecte-se comigo</h3>
+                <p>Sinta-se à vontade para entrar em contato através das redes sociais.</p>
+                <div class="area_cards_contatos">
+                    <div class="card_contato">
+                        <img src="src/assets/iconEmail.png" alt="">
+                        <p onclick="copiarEmail()" id="btn-email">Email</p>
+                    </div>
+                    <div class="card_contato">
+                        <img src="src/assets/iconLinkedin2.png" alt="">
+                        <a href="https://www.linkedin.com/in/letícia-brandão-couto-311353313/">
+                            <p>Linkedin</p>
+                        </a>
+                    </div>
+                    <div class="card_contato">
+                        <img src="src/assets/logoGithub1.png" alt="" id="logo_github">
+                        <a href="https://github.com/leticiacou/">
+                            <p>Github</p>
+                        </a>
+                    </div>
+                    <div class="card_contato">
+                        <img src="src/assets/iconInstagram.png" alt="" id="logo_insta">
+                        <a href="https://www.instagram.com/leticiab_couto/">
+                            <p>Instagram</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <h3>Feito por Letícia Brandão Couto ❤️</h3>
+        <p>© 2026 Todos os direitos reservados.</p>
+    </footer>
+    <script src="src/js/script.js"></script>
+</body>
+
+</html>
